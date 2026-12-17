@@ -1,7 +1,7 @@
 {
- "accounts": 150,
- "last_slot": 15888582,
- "last_updated": "2026-12-17T05:57:18+00:00",
- "runs": 50,
- "slots": 250
+ "accounts": 153,
+ "last_slot": 15890759,
+ "last_updated": "2026-12-17T13:12:45+00:00",
+ "runs": 51,
+ "slots": 255
 }
